@@ -1,10 +1,12 @@
 ---
-layout: cv
+layout: single
+title: "CV"
 permalink: /cv/
-title: cv
-nav: true
-nav_order: 4
-cv_pdf: Megh_Bhalerao_Resume.pdf
-description: 
+author_profile: true
+redirect_from:
+  - /resume
 ---
-<iframe width='100%' height='900px' frameborder='0' scrolling='yes' class='embed-responsive-item' src='https://meghbhalerao.github.io/assets/pdf/Megh_Bhalerao_Resume.pdf' allowfullscreen></iframe>
+
+<iframe src="{{ '/assets/pdf/Megh_Bhalerao_Resume.pdf' | relative_url }}" width="100%" height="900px" style="border: none;"></iframe>
+
+[Download PDF]({{ '/assets/pdf/Megh_Bhalerao_Resume.pdf' | relative_url }})

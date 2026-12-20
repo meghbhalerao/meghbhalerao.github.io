@@ -1,30 +1,30 @@
 ---
-layout: page
+layout: single
+title: "Teaching"
 permalink: /teaching/
-title: teaching
-description: Courses that I have TA'ed for
-nav: true
-nav_order: 5
+author_profile: true
 ---
----
-### Rice University
-##### *"[Reinforcement Learning]()"* (COMP 552)
+
+Courses that I have TA'ed for.
+
+## Rice University
+#### *"[Reinforcement Learning]()"* (COMP 552)
 - Prof. Vaibhav Unhelkar, Fall '25
 
-##### *"[Artificial Intelligence]()"* (COMP 540)
+#### *"[Artificial Intelligence]()"* (COMP 540)
 - Prof. Vaibhav Unhelkar, Spring '25
 
-### University of Washington
-##### *"[Algorithms & Complexity](https://courses.cs.washington.edu/courses/cse417/23au/)"* (CSE 417)
+## University of Washington
+#### *"[Algorithms & Complexity](https://courses.cs.washington.edu/courses/cse417/23au/)"* (CSE 417)
 - Prof. Richard Anderson, Fall '23
 
-##### *"[Circuit Theory](https://www.washington.edu/students/crscat/ee.html#ee233)"* (EE 233)
+#### *"[Circuit Theory](https://www.washington.edu/students/crscat/ee.html#ee233)"* (EE 233)
 - Prof. Mahmood Hameed, Spring '23
 
-##### *"[Analog Circuits for Sensor Systems](https://peden.ece.uw.edu/pmp/wp-content/uploads/sites/2/2022/04/AUT20_Analog-Circuits-for-Sensor-Systems-Silver.pdf)"* (EE P 538)
+#### *"[Analog Circuits for Sensor Systems](https://peden.ece.uw.edu/pmp/wp-content/uploads/sites/2/2022/04/AUT20_Analog-Circuits-for-Sensor-Systems-Silver.pdf)"* (EE P 538)
 - Prof. Mahmood Hameed, Winter '23
 
-##### *"[Fundamentals of Electrical Engineering](https://www.washington.edu/students/crscat/ee.html#ee215)"* (EE 215)
+#### *"[Fundamentals of Electrical Engineering](https://www.washington.edu/students/crscat/ee.html#ee215)"* (EE 215)
 - Prof. Mahmood Hameed, Fall '22
 - Prof. Georg Seelig, Spring '22
 

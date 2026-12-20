@@ -1,22 +1,10 @@
 ---
-layout: about
-title: about
 permalink: /
-# subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
-
-profile:
-  align: left
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  address: >
-    <p><a href="https://www.teaminglab.org/">Human-AI Teaming Lab</a></p>
-    <p>Rice University</p>
-    <p>Houston, TX</p>
-
-news: false  # includes a list of news items
-latest_posts: false  # includes a list of the newest posts
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: false  # includes social icons at the bottom of the page
+title: "About"
+author_profile: true
+redirect_from:
+  - /about/
+  - /about.html
 ---
 
 I am a third year PhD Student in Computer Science at Rice University, advised by [Prof. Vaibhav Unhelkar](https://unhelkar.github.io). I work on Human-Computer Interaction.
