@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   address: >
-    <p><a href="https://unhelkar.github.io/group/">HCAIR Lab</a></p>
+    <p><a href="https://www.teaminglab.org/">Teaming Lab</a></p>
     <p>Rice University</p>
     <p>Houston, TX</p>
 
@@ -19,7 +19,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false  # includes social icons at the bottom of the page
 ---
 
-I am a second year PhD Student in Computer Science at Rice University, advised by [Prof. Vaibhav Unhelkar](https://unhelkar.github.io). I work on Human-Computer Interaction.
+I am a third year PhD Student in Computer Science at Rice University, advised by [Prof. Vaibhav Unhelkar](https://unhelkar.github.io). I work on Human-Computer Interaction.
 
 I completed my Master's in Electrical & Computer Engineering at the University of Washington (in June 2024). I was a member of the [MELODI Lab](https://melodi.ece.uw.edu), advised by [Prof. Jeffrey Bilmes](https://people.ece.uw.edu/bilmes/p/pgs/index.html) conducting research at the intersection of Submodularity, Computer Vision, and Data Summarization. I have also collaborated with [Prof. Sheng Wang](https://homes.cs.washington.edu/~swang/) at UW CSE (2022) in areas of Biomedical Natural Language Procesing.
 
