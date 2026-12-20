@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   address: >
-    <p><a href="https://www.teaminglab.org/">Teaming Lab</a></p>
+    <p><a href="https://www.teaminglab.org/">Human-AI Teaming Lab</a></p>
     <p>Rice University</p>
     <p>Houston, TX</p>
 
