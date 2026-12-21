@@ -6,7 +6,8 @@ author_profile: true
 ---
 
 <style>
-.page__title { padding-bottom: 0.4em; border-bottom: 1px solid var(--global-border-color); }
+.page__title { margin-bottom: 0; padding-bottom: 0.4em; border-bottom: 1px solid var(--global-border-color); }
+.page__content h2:first-of-type { margin-top: 0.8em; }
 .page__content h2 { border-bottom: none; padding-bottom: 0; margin-bottom: 0.4em; }
 </style>
 
