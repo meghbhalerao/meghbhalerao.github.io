@@ -10,8 +10,6 @@ author_profile: true
 .course-prof { font-size: 0.8em; margin-top: 0; }
 </style>
 
-Courses that I have TA'ed for.
-
 ## Rice University
 #### Reinforcement Learning (COMP 552)
 {: .course-title}
@@ -45,8 +43,9 @@ Courses that I have TA'ed for.
 - Prof. Georg Seelig, Spring '22
 {: .course-prof}
 
-TA Responsibilities included:
+
+<!-- TA Responsibilities included:
 - Leading weekly lab and quiz sections, including preparing material for quiz sections
 - Preparation of exam questions
 - Grading laboratory work, assignments, and exams
-- Holding biweekly office hours
+- Holding biweekly office hours -->
