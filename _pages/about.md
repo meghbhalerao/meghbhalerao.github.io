@@ -18,4 +18,6 @@ In the past, I've worked on domain adaptation, semi-supervised learning (at Indi
 
 I was fortunate to be advised by [Prof. Krishnan CMC](https://sites.google.com/view/krishnan-chemmangat) during undergraduate studies at the National Institute of Technology Karnataka, India.
 
+I'm always interested in research collaborations and discussions, feel free to reach out in case you are interested!
+
 **Email**: megh.bhalerao@gmail.com / mb230@rice.edu
