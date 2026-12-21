@@ -6,7 +6,8 @@ author_profile: true
 ---
 
 <style>
-.course-title { font-size: 1.35em; margin-bottom: 0.1em; }
+.page__content h2 { font-size: 1.35em; }
+.course-title { font-size: 1.25em; margin-bottom: 0.1em; }
 .course-prof { font-size: 0.8em; margin-top: 0; }
 </style>
 
