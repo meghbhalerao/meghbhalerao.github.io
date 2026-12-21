@@ -17,3 +17,5 @@ I completed my Master's in Electrical & Computer Engineering at the University o
 In the past, I've worked on domain adaptation, semi-supervised learning (at Indian Institute of Science advised by [Prof. Soma Biswas](https://ee.iisc.ac.in/soma-biswas/)), and medical image analysis (UPenn, undergraduate thesis, advised by [Prof. Spyridon Bakas](https://medicine.iu.edu/faculty/64865/bakas-spyridon)). 
 
 I was fortunate to be advised by [Prof. Krishnan CMC](https://sites.google.com/view/krishnan-chemmangat) during undergraduate studies at the National Institute of Technology Karnataka, India.
+
+**Email**: megh.bhalerao@gmail.com / mb230@rice.edu
