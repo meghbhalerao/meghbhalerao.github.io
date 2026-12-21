@@ -16,7 +16,16 @@ $indent-var                 : 1.3em;
 
 /* System typefaces */
 $serif                      : Georgia, Times, serif;
-$sans-serif                 : -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+
+/* SITE FONT: change this one line to try another font.
+   Web fonts (loaded in _includes/head/custom.html):
+     "Source Serif 4", "EB Garamond", "Libertinus Serif", "Lora"
+   System fonts: Charter, Georgia
+   Original sans-serif look: -apple-system */
+$site-font                  : "EB Garamond";
+
+// The theme uses $sans-serif all over, so the chosen font goes first here.
+$sans-serif                 : $site-font, -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
 $monospace                  : Monaco, Consolas, "Lucida Console", monospace;
 
 /* Sans serif typefaces */
