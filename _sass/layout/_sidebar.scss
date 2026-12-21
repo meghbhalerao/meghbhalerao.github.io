@@ -156,8 +156,14 @@
   }
 
   img {
-    max-width: 175px;
+    max-width: 250px;
     border-radius: 0;
+
+    // slightly larger than the sidebar column; extends into the page's left padding
+    @include breakpoint($large) {
+      width: 115%;
+      max-width: none;
+    }
   }
 }
 
