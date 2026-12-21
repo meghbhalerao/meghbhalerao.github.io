@@ -1,35 +1,52 @@
 ---
 layout: single
-title: "Teaching"
+title: "Teaching Assistantships"
 permalink: /teaching/
 author_profile: true
 ---
 
+<style>
+.course-title { font-size: 1.35em; margin-bottom: 0.1em; }
+.course-prof { font-size: 0.8em; margin-top: 0; }
+</style>
+
 Courses that I have TA'ed for.
 
 ## Rice University
-#### *"[Reinforcement Learning]()"* (COMP 552)
+#### Reinforcement Learning (COMP 552)
+{: .course-title}
 - Prof. Vaibhav Unhelkar, Fall '25
+{: .course-prof}
 
-#### *"[Artificial Intelligence]()"* (COMP 540)
+#### Artificial Intelligence (COMP 540)
+{: .course-title}
 - Prof. Vaibhav Unhelkar, Spring '25
+{: .course-prof}
 
 ## University of Washington
-#### *"[Algorithms & Complexity](https://courses.cs.washington.edu/courses/cse417/23au/)"* (CSE 417)
+#### Algorithms & Complexity (CSE 417)
+{: .course-title}
 - Prof. Richard Anderson, Fall '23
+{: .course-prof}
 
-#### *"[Circuit Theory](https://www.washington.edu/students/crscat/ee.html#ee233)"* (EE 233)
+#### Circuit Theory (EE 233)
+{: .course-title}
 - Prof. Mahmood Hameed, Spring '23
+{: .course-prof}
 
-#### *"[Analog Circuits for Sensor Systems](https://peden.ece.uw.edu/pmp/wp-content/uploads/sites/2/2022/04/AUT20_Analog-Circuits-for-Sensor-Systems-Silver.pdf)"* (EE P 538)
+#### Analog Circuits for Sensor Systems (EE P 538)
+{: .course-title}
 - Prof. Mahmood Hameed, Winter '23
+{: .course-prof}
 
-#### *"[Fundamentals of Electrical Engineering](https://www.washington.edu/students/crscat/ee.html#ee215)"* (EE 215)
+#### Fundamentals of Electrical Engineering (EE 215)
+{: .course-title}
 - Prof. Mahmood Hameed, Fall '22
 - Prof. Georg Seelig, Spring '22
+{: .course-prof}
 
-TA Repsonsibilities included:
+TA Responsibilities included:
 - Leading weekly lab and quiz sections, including preparing material for quiz sections
 - Preparation of exam questions
-- Grading laboratory work, assignents, and exams
+- Grading laboratory work, assignments, and exams
 - Holding biweekly office hours
