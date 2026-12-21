@@ -455,3 +455,14 @@
     }
   }
 }
+
+/* Keep the theme toggle at the far right of the masthead */
+.greedy-nav .visible-links {
+  display: flex;
+  align-items: center;
+  width: 100%;
+
+  #theme-toggle {
+    margin-left: auto;
+  }
+}

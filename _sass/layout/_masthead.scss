@@ -79,31 +79,3 @@
   border-bottom: 2px solid var(--global-text-color);
   /* No need to repeat pointer-events and cursor here */
 }
-
-.masthead__menu {
-  position: relative;
-}
-
-.masthead__social {
-  position: absolute;
-  top: 0;
-  right: 0;
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  height: 2.5rem;
-  background: var(--global-bg-color);
-  z-index: 11;
-
-  a {
-    color: var(--global-masthead-link-color);
-    font-size: 1.25rem;
-
-    &:hover {
-      color: var(--global-masthead-link-color-hover);
-    }
-  }
-}
