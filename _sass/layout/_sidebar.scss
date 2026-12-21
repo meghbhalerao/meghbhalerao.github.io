@@ -325,3 +325,11 @@
     }
   }
 }
+
+// The header script pads the sidebar by the header height. Below the two-column
+// layout the sidebar scrolls with the page, so that padding is only a gap.
+@include breakpoint(max-width $large - 1px) {
+  .sidebar {
+    padding-top: 0 !important;
+  }
+}
