@@ -467,9 +467,22 @@
 .greedy-nav .visible-links {
   display: flex;
   align-items: center;
-  width: 100%;
+  // Fill the header, but grow past it when the tabs don't fit: that is how the
+  // greedy-nav script knows to move tabs into the dropdown menu.
+  width: max-content;
+  min-width: 100%;
+
+  // Desktop keeps the whole row of tabs, with no menu.
+  @include breakpoint($large) {
+    width: 100%;
+  }
 
   #theme-toggle {
     margin-left: auto;
   }
+}
+
+// With the menu button showing, leave room for it on the right.
+.greedy-nav:has(> .greedy-nav__toggle:not(.hidden)) .visible-links {
+  min-width: calc(100% - 6rem);
 }
