@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Megh Bhalerao"
 title_separator          : "-"
 name                     : &name "Megh Bhalerao"
-description              : &description "Megh Bhalerao - PhD student in Computer Science at Rice University"
+description              : &description "Megh Bhalerao - PhD Candidate in Computer Science at Rice University"
 url                      : https://meghbhalerao.github.io
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Megh Bhalerao"
   pronouns         : # example: "she/her"  
-  bio              : "PhD student, Computer Science"
+  bio              : "PhD Candidate, Computer Science"
   location         : "Houston, TX"
   employer         : "Rice University"
   uri              : # URL
